@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""GlassNote - a transparent notepad with tabs, a highlighter, a banner
-message and plenty of customization.
+"""GlassNote is a 
  
-Requires PyQt6:  sudo pacman -S python-pyqt6
+Needs PyQt6:  sudo pacman -S python-pyqt6 for arch based distros, 
+sudo apt install python-pyqt6 on Debian based distros, and sudo dnf install python3-pyqt6.
 Run with:        python3 glassnote.py
 """
  
@@ -25,9 +25,8 @@ from PyQt6.QtWidgets import (
  
 DATA_DIR = Path.home() / ".local/share/glassnote"
 NOTES_PATH = DATA_DIR / "notes.json"
-OLD_NOTE_PATH = DATA_DIR / "note.txt"  # from v1, migrated automatically
+OLD_NOTE_PATH = DATA_DIR / "note.txt" .
  
-# Every customizable setting and its default value.
 DEFAULTS = {
     "bg_color": "#121218",
     "opacity": 40,
